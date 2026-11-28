@@ -38,9 +38,9 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
 {
   "_id": "621ffdc136468d709f180294",
   "id": "sentence-transformers/all-MiniLM-L6-v2",
-  "likes": 6193,
+  "likes": 6199,
   "private": false,
-  "downloads": 161956912,
+  "downloads": 161473289,
   "tags": [
     "sentence-transformers",
     "pytorch",
@@ -95,7 +95,7 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
   "createdAt": "2022-03-02T23:29:05.000Z",
   "modelId": "sentence-transformers/all-MiniLM-L6-v2",
   "_sourceUrl": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=30",
-  "_extractedAt": "2026-11-27T23:39:47.173Z"
+  "_extractedAt": "2026-11-28T20:00:12.553Z"
 }
 ```
 
